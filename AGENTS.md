@@ -19,3 +19,8 @@ Shared changes: PR `dev-centr/agent-rules`. Org-only: commit here.
 - Gemini: Generative Language API + key **FTN Gemini API Key** on the platform project.
 - Maps: web uses OpenFreeMap + Radar; Google Maps keys on GCP are legacy unless Flutter needs them.
 - Multi-account gcloud login: see shared `dev-centr/agent-rules` (not duplicated here).
+
+## Org settings
+
+- `PROJECT_MANAGEMENT`: `github-projects` - where team tasks go (skill `human-task-list`; Linear planned)
+- `PROJECT_MANAGEMENT_URL`: `https://github.com/orgs/FoodTruckNerdz/projects` (org projects index until the main roadmap board is pinned)

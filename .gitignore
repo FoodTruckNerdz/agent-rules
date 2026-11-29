@@ -6,6 +6,7 @@
 
 # Tracked root files and directories
 !/.gitignore
+!/.agent-push-policy.json5
 !/.editorconfig
 !/.gitattributes
 !/.github/**

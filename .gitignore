@@ -10,6 +10,8 @@
 !/.editorconfig
 !/.gitattributes
 !/.github/**
+!/scripts/
+!/scripts/publish-skills-set-release.mjs
 !/AGENTS.md
 !/README.md
 !CHANGELOG.adoc
